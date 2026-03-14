@@ -1,0 +1,11 @@
+﻿.venv/
+.venv*/
+data/
+models/
+outputs/
+__pycache__/
+*.pyc
+*.safetensors
+*.bin
+*.log
+.env
