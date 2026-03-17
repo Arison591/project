@@ -1,4 +1,4 @@
-﻿# Llama-3 ReAct (Tool-Calling) SFT Pipeline (Windows, Single GPU)
+﻿# Qwen 0.5B ReAct (Tool-Calling) SFT Pipeline (Windows, Single GPU)
 
 This repo generates ~3k ReAct-format conversations using GPT-4o, then fine-tunes Llama-3 with LoRA/QLoRA.
 
@@ -27,7 +27,7 @@ pip install -r requirements.txt
 python .\scripts\download_model.py --repo Qwen/qwen2-0.5b-Instruct --out .\models\qwen2-0.5b
 ```
 
-## 2) Generate 3k ReAct conversations (GPT-4o)
+## 2) Generate 3k ReAct conversations (qwen2-1.5b)
 ```powershell
 python .\scripts\gen_react.py --count 3000 --per-call 2 --model .\models\qwen2-1.5b --out .\data\raw\react_raw.jsonl --device cpu
 python .\scripts\build_dataset.py --in .\data\raw\react_raw.jsonl --out .\data\processed\react_train.jsonl
